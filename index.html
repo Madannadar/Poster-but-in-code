@@ -4,44 +4,64 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Accelerator & Incubation Awareness</title>
-  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-  <div class="poster">
-    <div class="top-section">
-      <img src="images/1.png" alt="SIES Logo" class="logo"/>
-      <img src="images/2.png" alt="Middle Logo" class="logo"/>
-      <img src="images/3.png" alt="IIC Logo" class="logo"/>
+<body class="bg-white flex items-center justify-center min-h-screen">
+  <div class="max-w-4xl  p-6 text-center shadow-lg">
+    
+    <!-- Top Logos -->
+    <div class="flex justify-center items-center gap-6 mb-6">
+      <img src="images/1.png" alt="SIES Logo" class="h-16" />
+      <img src="images/2.png" alt="Middle Logo" class="h-16" />
+      <img src="images/3.png" alt="IIC Logo" class="h-16" />
     </div>
 
-    <h1 class="college-name">SIES GRADUATE SCHOOL OF TECHNOLOGY</h1>
-    <p class="college-info">
+    <!-- College Title -->
+    <h1 class="text-2xl font-bold uppercase">SIES GRADUATE SCHOOL OF TECHNOLOGY</h1>
+    <p class="text-sm mt-2 leading-relaxed">
       (UGC-Autonomous Institution, Gov. of India) <br/>
       Sri Chandrashekarendra Saraswati Vidyapuram, Plot IC-E,<br/>
       Sector V, Nerul, Navi Mumbai 400706, INDIA
     </p>
 
-    <h2 class="department">DEPARTMENT OF ARTIFICIAL INTELLIGENCE<br/>AND MACHINE LEARNING</h2>
+    <!-- Department -->
+    <h2 class="mt-6 font-bold text-lg uppercase">
+      Department of Artificial Intelligence<br/>and Machine Learning
+    </h2>
 
-    <h2 class="session-title">ACCELERATOR &<br/>INCUBATION<br/>AWARENESS SESSION</h2>
+    <!-- Session Title + Speaker Image -->
+    <div class="flex flex-col md:flex-row items-center justify-center gap-8 mt-6">
+      <!-- Session Title -->
+      <div class="text-center md:text-left">
+        <h2 class="text-3xl font-bold uppercase leading-tight">
+          Accelerator &<br/>Incubation<br/>Awareness Session
+        </h2>
 
-    <p class="date-time">
-      <span class="orange">28TH JULY 2025<br/>11 AM</span>
-    </p>
+        <!-- Date & Time -->
+        <p class="text-orange-600 font-bold text-xl mt-4">
+          28th July 2025<br/>11 AM
+        </p>
 
-    <p class="coordinator">
-      Facility Coordinator<br/>
-      <strong>Dr. Bhagyalakshmi</strong>
-    </p>
-
-    <div class="speaker-container">
-      <div class="speaker-text">
-        <p class="speaker-name">Samved Mantri</p>
-        <p class="speaker-title">Co-Founder & Business Strategy Lead</p>
-        <p class="company">Markscape Pvt. Ltd.</p>
+        <!-- Coordinator -->
+        <p class="mt-2 text-base">
+          Facility Coordinator<br/>
+          <span class="font-semibold">Dr. Bhagyalakshmi</span>
+        </p>
       </div>
-      <div class="speaker-img">
-        <img src="images/4.jpg" alt="Samved Mantri" class="speaker-photo" />
+
+      <!-- Speaker Image -->
+      <div class="shrink-0">
+        <img src="images/4.jpg" alt="Samved Mantri"
+             class="w-64 scale-110 transform border-4 border-orange-500 rounded-md shadow-lg" />
+      </div>
+    </div>
+
+    <!-- Speaker Details -->
+    <div class="bg-[#001f2f] text-white flex justify-between items-center p-4 rounded-lg mt-8 flex-wrap">
+      <div class="text-left">
+        <p class="text-lg font-semibold">Mr. Samved Mantri</p>
+        <p class="text-sm">Co-Founder & Business Strategy Lead</p>
+        <p class="text-sm">Markscape Pvt. Ltd.</p>
       </div>
     </div>
   </div>
